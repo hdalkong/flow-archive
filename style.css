@@ -19,3 +19,16 @@
 
 /* Portrait stage photographs retain original pixels and orientation. */
 .hero-slide:nth-child(4){object-position:center 53%}.hero-slide:nth-child(5){object-position:center 64%}
+
+/* Early Access v0.1.3: descriptions next to each action, prioritized restore format. */
+.record-warning{border-left:3px solid #a4b67a;padding:9px 12px;background:#eef2e7;border-radius:0 8px 8px 0}
+.record-warning strong{font-weight:750}
+.record-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.record-option{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.record-option button{width:100%;justify-content:flex-start;white-space:normal;text-align:left;line-height:1.4;min-height:44px}
+.record-option p,.record-format-note{font-size:.85rem;line-height:1.65;color:#46513d}
+.record-other{border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
+.record-other h3{font-size:1rem;letter-spacing:-.025em}
+.record-other .plain{font-size:.85rem;min-height:40px;padding:8px 0}
+.record-format-note{margin:6px 0}
+@media(max-width:600px){.record-actions{grid-template-columns:1fr;gap:8px}.record-option{padding:10px}.record-option button{padding:10px 12px}}
