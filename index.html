@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff"><meta name="description" content="망원정 클래스 작품반 아카이브와 나만의 무용 기록"><title>FLOW ARCHIVE · 망원정 클래스 · Early Access</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=0.1.4"></head>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff"><meta name="description" content="망원정 클래스 작품반 아카이브와 나만의 무용 기록"><title>FLOW ARCHIVE · 망원정 클래스 · Early Access</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=0.1.5"></head>
 <body>
 <header class="header"><div class="header-inner"><button class="brand" data-nav="home" aria-label="홈"><span class="brand-mark" aria-hidden="true">F<span>.</span></span><span><b>FLOW ARCHIVE.</b><small>MANGWONJEONG CLASS</small></span></button><nav aria-label="주 메뉴" class="desktop-nav" id="desktop-nav"></nav><button class="header-action" data-nav="my" aria-label="내 FLOW 기록"><span class="avatar">M</span></button></div></header>
 <main id="app" tabindex="-1"><div class="loading">아카이브 불러오는 중…</div></main>
@@ -9,5 +9,5 @@
 <dialog id="export-dialog" aria-labelledby="export-title"><div class="dialog-head"><h2 id="export-title">파일 내보내기</h2><button class="icon-btn" id="export-close" aria-label="닫기">✕</button></div><div class="dialog-body"><p id="export-hint" class="early-note"></p><div class="button-row"><a class="primary" id="export-download">파일 다운로드</a><button class="secondary" id="export-copy">내용 복사</button><button class="secondary" id="export-select">전체 선택</button></div><label class="field export-field">파일 내용<textarea id="export-text" rows="9" readonly spellcheck="false"></textarea></label><p id="export-result" role="status" class="early-note"></p></div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <input type="file" accept="application/json,.json" id="import-file" hidden>
-<script src="app.js?v=0.1.4" defer></script>
+<script src="app.js?v=0.1.5" defer></script>
 </body></html>
