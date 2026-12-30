@@ -1,2 +1,18 @@
-# flow-archive
-Open-source dance class archive and personal dance journey tracker. Early Access for Mangwonjeong Class (망원정 클래스).
+# FLOW ARCHIVE · 망원정 클래스 Early Access v0.1.2
+
+정적 웹사이트입니다. 클래스 데이터는 공개 허가를 받은 스냅샷만 포함하고, 개인 기록은 서버 또는 브라우저 영구 저장소에 저장하지 않습니다.
+
+## 실행
+`python -m http.server 8000` 실행 후 http://localhost:8000 접속.
+GitHub Pages에서는 저장소의 메인 브랜치 루트(/)를 Pages 배포 폴더로 사용하세요. 모든 자산은 상대 경로입니다.
+
+
+## 개인 데이터
+- JSON 백업은 수강 여부/분반/즐겨찾기/다시 추고 싶은 작품/개인 메모/영상 링크를 보관하며 이전 v1 형식과 호환됩니다.
+- JSON 불러오기는 현재 세션의 기록을 교체합니다. 현재 공개 카탈로그에 없는 ID의 기록은 보존하나 통계에서 제외됩니다.
+- CSV는 UTF-8 BOM, Markdown은 UTF-8입니다. JSON만 재가져오기 용도입니다. 다운로드가 제한되면 내보내기 창에서 전체 내용 복사 또는 다운로드 재시도를 이용하세요.
+- 새로고침 시 세션은 초기화됩니다. 개인 기록은 외부 서버에 전송하지 않습니다.
+
+## 공개 전 확인
+메인 사진 5장은 제공받은 실제 학원 및 공연 사진으로 교체했습니다. 공개 범위와 재배포 권한은 제공자 승인 범위를 따릅니다. 코드용 라이선스는 별도로 결정하고, 콘텐츠에 동일한 라이선스를 자동 적용하지 마세요. `archive.json`의 work_id와 section_id는 기존 백업과 호환되도록 유지하세요.
+데이터 업데이트는 archive.json 교체 및 새 배포로 진행합니다. 원본 Google Sheets 주소 및 서버·관리자 코드가 포함되지 않습니다.
