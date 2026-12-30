@@ -32,3 +32,10 @@
 .record-other .plain{font-size:.85rem;min-height:40px;padding:8px 0}
 .record-format-note{margin:6px 0}
 @media(max-width:600px){.record-actions{grid-template-columns:1fr;gap:8px}.record-option{padding:10px}.record-option button{padding:10px 12px}}
+
+/* v0.1.4: persistent detail affordance and stable card height on attendance changes. */
+.work-hint{display:flex;align-items:center;gap:4px;color:#52614d;font-size:.76rem;font-weight:600;margin-top:7px;line-height:1.35}
+.work-hint .ico{width:13px;height:13px}
+.work-title:hover .work-hint{text-decoration:underline;text-underline-offset:2px}
+.work-card .check-btn{white-space:nowrap}
+.metric .number{font-variant-numeric:tabular-nums}
